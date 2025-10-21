@@ -1,0 +1,16 @@
+{
+  "network": "base-sepolia",
+  "chainId": 84532,
+  "contractAddress": "0x2837c5cabb5eb6e8bf603a4071436236a2407aac",
+  "deployer": "0x345924f66825794e424f9b402756d7015a8dc12e",
+  "adminAddress": "0x345924f66825794e424f9b402756d7015a8dc12e",
+  "timestamp": "2025-10-21T18:17:08.717Z",
+  "blockNumber": "32651170",
+  "roles": {
+    "ADMIN_ROLE": "0xa49807205ce4d355092ef5a8a18f56e8913cf4a201fbe287825b095693c21775",
+    "REGISTRAR_ROLE": "0xedcc084d3dcd65a1f7f23c65c46722faca6953d28e43150a467cf43e5c309238",
+    "DEFAULT_ADMIN_ROLE": "0x0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "explorer": "https://sepolia.basescan.org/address/0x2837c5cabb5eb6e8bf603a4071436236a2407aac",
+  "verifyCommand": "npx hardhat verify --network base-sepolia 0x2837c5cabb5eb6e8bf603a4071436236a2407aac 0x345924f66825794e424f9b402756d7015a8dc12e"
+}
